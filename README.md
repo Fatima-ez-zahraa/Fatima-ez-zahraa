@@ -16,7 +16,6 @@ I design systems that transform **data into decisions** and applications into **
 💡 What I do:
 - 📊 Data analysis & visualization  
 - 📈 BI dashboards & reporting   
-- 🗄️ Database management (Oracle – Junior DBA)  
 - 🤖 Data-driven automation systems  
 
  Goal: Build **smart, scalable, and data-powered solutions**.
@@ -117,7 +116,7 @@ I design systems that transform **data into decisions** and applications into **
   <a href="https://www.linkedin.com/in/bendrissfatima-ez-zahraa/" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yahya-sanbati" height="30" width="40" />
   </a>
-  <a href="https://instagram.com/fatima.ez.zahraa" target="blank">
+  <a href="https://instagram.com/fatimaezzahraa_bendriss" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sanbati_yahya" height="30" width="40" />
   </a>
   <a href="https://wa.me/+212762214100" target="blank">
@@ -126,18 +125,6 @@ I design systems that transform **data into decisions** and applications into **
   
 </p>
 
-
-
----
-
-[![Your GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=fatima-ez-zahraa&bg_color=000000&color=ffffff&line=2e8b57&point=ffffff&area=true&hide_border=false)](https://github.com/fatima-ez-zahraa/github-readme-activity-graph)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatima-ez-zahraa/fatima-ez-zahraa/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/fatima-ez-zahraa/fatima-ez-zahraa/output/snake.svg" alt="Snake animation">
-  </picture>
-</p>
  
  
 --- 
